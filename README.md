@@ -6,7 +6,7 @@ A content-based movie recommendation web application built with **Python**, **Sc
 
 ## 🚀 Live Demo
 
-- **Deployed App**: [Streamlit Cloud App Link](https://movie-recommender-model-458.streamlit.app/)
+- **Deployed App**: [My Streamlit Cloud App Link](https://movie-recommender-model-458.streamlit.app/)
 
 ---
 
